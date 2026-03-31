@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EncurtaJá - O Encurtador SaaS Completo 🚀
 
-## Getting Started
+O **EncurtaJá** é uma plataforma robusta de gestão de links encurtados, focada em análise de dados e monitoramento em tempo real. Desenvolvido com **Next.js 16**, este projeto oferece ferramentas enterprise para transformar links simples em fontes de inteligência.
 
-First, run the development server:
+## 💎 Funcionalidades Premium
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- ⚡ **Encurtamento Instantâneo:** Crie links poderosos em milissegundos.
+- 🔐 **Autenticação Segura:** Proteção de rotas via Middleware com Supabase Auth.
+- 📊 **Analytics Avançado:** Gráficos interativos (Recharts) mostrando tendências de cliques nos últimos 30 dias.
+- 📱 **Alerta WhatsApp (Evolution API):** Receba notificações em tempo real a cada clique, com IP e Geolocalização do visitante.
+- 📁 **Gestão de Ciclo de Vida:** Controle de expiração e status (Ativar/Pausar) manual dos links.
+- 📤 **Exportação de Dados:** Gere relatórios completos em CSV compatíveis com Excel.
+- 🎨 **Design Glassmorphism:** Interface premium, responsiva e elegante com Lucide Icons.
+- 🖼️ **QR Code Dinâmico:** Gere códigos QR para seus links automaticamente.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tecnologias Utilizadas
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Frontend:** Next.js (App Router), Vanilla CSS, Lucide Icons.
+- **Backend:** Next.js API Routes, Repository & Service Pattern.
+- **Banco de Dados:** Supabase (PostgreSQL).
+- **Notificações:** Evolution API (Integração WhatsApp).
+- **Gráficos:** Recharts.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Como Executar o Projeto Localmente
 
-## Learn More
+1. **Clone o repositório:**
+   ```bash
+   git clone [url-do-repositorio]
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Configure as variáveis de ambiente:**
+   Renomeie o arquivo `.env.example` para `.env` e preencha as suas credenciais do Supabase e Evolution API.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Inicie o servidor de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+5. **Acesse:** `http://localhost:3000`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Desenvolvido por [Carlos (Carlinnn)](https://github.com/Carlinnn).
